@@ -2,10 +2,12 @@
 
 Hands-on Cisco networking labs from my **Computer Systems Technology – Networking** program at Centennial College, done on physical equipment and in Cisco Packet Tracer.
 
+
 ![Cisco IOS](https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
-![SSH](https://img.shields.io/badge/SSHv2-0B2A4A?style=for-the-badge)
-![IPv6](https://img.shields.io/badge/IPv4_%2F_IPv6-0078D4?style=for-the-badge)
+![VLANs & Trunking](https://img.shields.io/badge/VLANs_%26_Trunking-0B2A4A?style=for-the-badge)
+![IPv4 / IPv6](https://img.shields.io/badge/IPv4_%2F_IPv6-0078D4?style=for-the-badge)
+![Routing](https://img.shields.io/badge/Routing-1674A5?style=for-the-badge)
+
 
 ---
 

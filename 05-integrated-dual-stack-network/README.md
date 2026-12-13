@@ -410,6 +410,15 @@ A successful initial configuration does not automatically demonstrate fault tole
 
 ---
 
+## Project Files
+
+- [Packet Tracer Project](packet-tracer/srwe_mock-exam.pkt)
+- [R1 Configuration](configs/R1.txt)
+- [SW1 Configuration](configs/SW1.txt)
+- [SW2 Configuration](configs/SW2.txt)
+
+The Cisco IOS configurations are provided for documentation purposes, with credentials redacted.
+
 ## Key Takeaways
 
 This project brought together several networking concepts previously explored through individual Cisco labs.
